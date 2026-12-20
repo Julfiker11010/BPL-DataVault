@@ -29,7 +29,7 @@ We have collected real-time data from CricSheet. They provides all types of Cric
 
 🙌 Huge thanks to my teammates:
 
-@Md Julfiker Hossain
+@Abir Rahman
 
 @Sudeepta Mandal
 
